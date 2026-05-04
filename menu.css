@@ -1,0 +1,19 @@
+body {
+    background: url(conway.gif) no-repeat;
+    background-size: cover;
+
+    color: azure;
+}
+
+hr {
+    display: none;
+}
+
+h2 {
+    font-weight: bold;
+    font-style: sans-serif;
+}
+
+div#menu, h1, div, div, li, ol {
+    text-align: center; 
+}

@@ -1,0 +1,12 @@
+container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; /* Centers the container once it hits max-width */
+}
+
+h1 {display:inline-block;margin-right:10px;} 
+button {display:inline-block;} 
+
+header {
+    margin: 20px;
+}

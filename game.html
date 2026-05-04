@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Stylesheet" href="reset.css">
+    <link rel="Stylesheet" href="game.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Conways game of Life</h1>
+            <button id="startButton">Start</button>
+            <button id="pauseButton" disabled="true">Pause</button>
+            <button id="resetButton">Reset</button>
+            <button id="randomButton" onClick="displauyRandomGrid()" value="Randomize the board">Random</button>
+            <button id="backButton" onClick="returnToMenu()" value="Return to menu">Back</button>
+            <!--
+                Radio buttons to change the game speed
+                Turn the grid on and off.
+            
+            -->
+            <br>
+        </div>
+    </header>
+    <section>
+        <!-- Side menu where players can see different prexisting shapes, can be poped up or hidden -->
+        <div>
+        </div>
+        <!-- Main canvas for the game goes here -->
+        <div id="board">
+            <canvas id="myCanvas" class="container" width="5400" height="1800" style="border:1px solid #000000;"></canvas>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/9.3.2/math.js"></script>
+            <script src="game.js"></script>
+        </div>
+        <!-- Menu options and stuff in the corner I guess -->
+        <div></div>
+    </section>
+</body>
+</html>
